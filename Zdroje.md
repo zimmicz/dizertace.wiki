@@ -1,0 +1,1 @@
+* [Johan Bollen, Huina Mao, Xiaojun Zeng: Twitter mood predicts the stock market]()
